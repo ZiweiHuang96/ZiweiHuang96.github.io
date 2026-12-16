@@ -137,6 +137,7 @@
 + *Channel Measurements, Modeling, and Application for Complex High-Mobility Vehicular Communication Scenarios*, School of Electronic and Information Engineering, South China University of Technology, 2022
 
 # Awards
++ ***First Grade in the Research Performance Assessment under the Postdoctoral Fellowship Program of the China Postdoctoral Science Foundation, 2026***
 + ***Second Prize, Natural Science Award, China Institute of Communications (CIC), 2026***
 + ***Peking University Outstanding Postdoctoral Researcher Award, 2026***
 + ***IEEE Communications Society Best Survey Paper Award, 2026***
