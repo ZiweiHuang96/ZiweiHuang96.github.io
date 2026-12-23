@@ -140,7 +140,7 @@
 
 # Awards
 + ***First Grade in the Research Performance Assessment under the Postdoctoral Fellowship Program of the China Postdoctoral Science Foundation, 2026***
-+ ***Second Prize, Natural Science Award, China Institute of Communications (CIC), 2026***
++ ***Second Prize of the Natural Science Award of the China Institute of Communications (CIC), 2026***
 + ***Peking University Outstanding Postdoctoral Researcher Award, 2026***
 + ***IEEE Communications Society Best Survey Paper Award, 2026***
 + ***2025 Top 10 Scientific and Technological Advances in Information and Communications, 2026***
